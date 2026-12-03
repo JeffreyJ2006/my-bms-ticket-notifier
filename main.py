@@ -572,6 +572,13 @@ def main():
         all_dates.extend(parse_dates(data))
         all_shows.extend(parse_shows(data))
 
+# DEBUG: Inspect BookMyShow's showtime structure
+widgets = data.get("data", {}).get("showtimeWidgets", [])
+if widgets:
+    print("\n===== BMS SHOWTIME API DEBUG =====")
+    print(json.dumps(widgets, indent=2)[:15000])
+    print("===== END DEBUG =====\n")
+
     if not all_shows:
         print("  ❌ No showtimes found.")
         sys.exit(0)
