@@ -1,5 +1,38 @@
 {
-  "shows": {},
+  "shows": {
+    "CBMC|17959|20261217|NORMAL": {
+      "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam",
+      "time": "01:25 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "61.74",
+      "status": "0"
+    },
+    "CBMC|17959|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam",
+      "time": "01:25 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "210.98",
+      "status": "1"
+    },
+    "CBMC|17958|20261217|NORMAL": {
+      "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam",
+      "time": "01:45 PM",
+      "date": "20261217",
+      "cat": "NORMAL",
+      "price": "61.74",
+      "status": "2"
+    },
+    "CBMC|17958|20261217|EXECUTIVE": {
+      "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam",
+      "time": "01:45 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "210.98",
+      "status": "1"
+    }
+  },
   "dates": {
     "20261217": "BOOKABLE",
     "20261218": "AVAILABLE",
